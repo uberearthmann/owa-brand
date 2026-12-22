@@ -9498,3 +9498,7 @@ header .logo img,
   height: 28px !important;
   width: auto;
 }
+.btn.btn-inverse-outline-primary:not(:hover):not(:active):not(.show) {
+  color: #EDEDED !important;
+  border-color: #8DA0A5 !important;
+}
