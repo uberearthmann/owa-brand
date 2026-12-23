@@ -4576,6 +4576,7 @@ div[role=heading].h2 + .list-unstyled.m-0.mt-4.pt-2 li .small.mb-2 {
 .pgn__card-grid .course-card .pgn__card-wrapper-image-cap.vertical {
   max-height: none;
   height: 162px;
+  height: auto;
 }
 .pgn__card-grid .course-card .pgn__card-wrapper-image-cap.vertical .pgn__card-image-cap {
   height: 100%;
@@ -9501,4 +9502,20 @@ header .logo img,
 .btn.btn-inverse-outline-primary:not(:hover):not(:active):not(.show) {
   color: #EDEDED !important;
   border-color: #8DA0A5 !important;
+}
+.course-card .pgn__card-header-content,
+.course-card .pgn__card-header-title-sm {
+  color: #EDEDED !important;
+}
+.home-banner .animation-wrapper > .lead {
+  display: none;
+}
+.home-banner .animation-wrapper > .container-mw-sm::before {
+  content: "Take the controls. Go anywhere.";
+  display: block;
+  color: #A9BBBF;
+  font-size: 18px;
+}
+.site-header-desktop .btn-link {
+  color: #EDEDED;
 }

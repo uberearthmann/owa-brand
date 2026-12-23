@@ -120,3 +120,32 @@ header .logo img,
   color: #EDEDED !important;
   border-color: #8DA0A5 !important;
 }
+
+// ---- v1.1.2: course catalog (John, Dec 23 2026) ----
+// Course titles were black on ink
+.course-card .pgn__card-header-content,
+.course-card .pgn__card-header-title-sm {
+  color: #EDEDED !important;
+}
+
+// The cover was taller than its box and ran over the course number
+.pgn__card-grid .course-card .pgn__card-wrapper-image-cap.vertical {
+  height: auto;
+}
+
+// Our line in place of Open edX's default "It works!" text
+.home-banner .animation-wrapper > .lead {
+  display: none;
+}
+
+.home-banner .animation-wrapper > .container-mw-sm::before {
+  content: "Take the controls. Go anywhere.";
+  display: block;
+  color: #A9BBBF;
+  font-size: 18px;
+}
+
+// "Login" was dark blue on ink
+.site-header-desktop .btn-link {
+  color: #EDEDED;
+}
