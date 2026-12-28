@@ -1,0 +1,7 @@
+## Open Worlds: shared styles for every lesson page (John, Dec 27, 2026).
+## The LMS adds this file to the <head> of each page it draws, including the lesson frame inside the player.
+## Change a rule here and it changes in every course at once. No course import, no image rebuild.
+<style>
+/* Indigo's dark mode turns bold text and bullets in lists near-white, but our lessons are always on white paper. */
+.owa ul li strong, .owa ul li::marker { color: #1a1a1a !important; }
+</style>
